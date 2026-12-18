@@ -4,6 +4,14 @@ A custom VEX V5 swerve drive robot featuring multi-axis holonomic mobility and a
 
 <img width="3024" height="4032" alt="IMG_3603" src="https://github.com/user-attachments/assets/e9de5681-9e11-448a-8af2-4b473ef52574" />
 
+## Project Context
+
+This swerve drivetrain was built in 10th grade by students at Emerald High School: Prasham Yadothare, Eshaan Savanur, Vihan Pillay, Yashmit Sunkara, and Riddhish Saravanan. It came before our FTC swerve drivetrain.
+
+It was a fully independent project. We designed, built, and programmed it in our own time outside of class, and we did not follow class guidelines when making it. We documented our progress as we went and submitted that documentation for our POE class, but the project itself was done independently of the class.
+
+The robot was programmed at school, and GitHub is blocked on the school Wi-Fi, so we could not commit from the school computers. Instead, we passed the code between machines through a shared Google Drive folder and uploaded it to this repository from there. That is why this repository does not show the day-to-day development history of the code.
+
 
 ## Overview
 
